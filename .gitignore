@@ -1,0 +1,11 @@
+﻿.DS_Store
+*.log
+.env
+
+# Local/generated uploads
+Testi_Circolari/*
+!Testi_Circolari/.gitkeep
+
+# Local database dumps or credentials
+passwordUtenti.txt
+circolari.sql

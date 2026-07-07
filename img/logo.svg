@@ -1,0 +1,12 @@
+<svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Circolari Scolastiche">
+  <!-- Documento con angolo ripiegato -->
+  <polygon points="2,2 34,2 42,10 42,42 2,42" fill="#3B82C4" rx="2"/>
+  <!-- Angolo ripiegato (ombra) -->
+  <polygon points="34,2 42,10 34,10" fill="#2C5F8A"/>
+  <!-- Riga 1 -->
+  <line x1="9" y1="18" x2="35" y2="18" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <!-- Riga 2 -->
+  <line x1="9" y1="25" x2="35" y2="25" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <!-- Riga 3 (corta) -->
+  <line x1="9" y1="32" x2="25" y2="32" stroke="rgba(255,255,255,0.6)" stroke-width="3" stroke-linecap="round"/>
+</svg>
